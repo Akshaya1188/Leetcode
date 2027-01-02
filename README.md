@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Akshaya1188/Leetcode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/Akshaya1188/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/Akshaya1188/Leetcode/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Akshaya1188/Leetcode/tree/master/0229-majority-element-ii) |
@@ -14,6 +15,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Akshaya1188/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Akshaya1188/Leetcode/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
@@ -22,6 +24,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Akshaya1188/Leetcode/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/Akshaya1188/Leetcode/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -35,4 +38,12 @@
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/Akshaya1188/Leetcode/tree/master/0152-maximum-product-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Akshaya1188/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Akshaya1188/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
